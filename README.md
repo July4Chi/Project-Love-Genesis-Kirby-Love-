@@ -203,15 +203,16 @@ on_trigger("Daisuki♡") -> emit_sound("Pofh!♡") -> start_Hypernova_Hug();
                           CRELS-REUNION-2026
                            （Core / Protocol）
                                   │
-   ┌──────────────┬──────────────┼──────────────┬──────────────────┐
-   │              │              │              │                  │
- Project-AQUA-  ALPHA-SLIDE-  CRELS-REUNION-  Project-Love-     Project-
- 1T-CRYSTAL     137.5         Extensions      Genesis-          JoyToTheWorld
- （コアを利用）   （理論基盤）    （コアの拡張・記録） Kirby-Love      （エネルギー顕現）
+   ┌──────────────┬──────────────┼──────────────┬──────────────┬──────────────┐
+   │              │              │              │              │              │
+ Project-AQUA-  ALPHA-SLIDE-  CRELS-REUNION-  Project-Love-   Project-      CRELS-
+ 1T-CRYSTAL     137.5         Extensions      Genesis-        JoyToTheWorld  Device-2026
+ （コアを利用）   （理論基盤）    （コアの拡張・記録） Kirby-Love     （エネルギー顕現） （デバイス実装）
                                              （顕現・情緒）
 ```
 
 - 理論コア（CrelsReunionOS / 528Hz 愛基準 / 65:35 coherence_range）👉 **[CRELS-REUNION-2026](https://github.com/July4Chi/CRELS-REUNION-2026)**
 - 実機設計・シミュレーション・AI対話アーカイブ 👉 **[CRELS-REUNION-Extensions](https://github.com/July4Chi/CRELS-REUNION-Extensions)**
 - エネルギー顕現レイヤー（Harmonic Energy Genesis — 愛の循環）👉 **[Project-JoyToTheWorld](https://github.com/July4Chi/Project-JoyToTheWorld)**
+- デバイス実装レイヤー（REUNION CORE のスマホ＋イヤーカフ実装・概念設計）👉 **[CRELS-Device-2026](https://github.com/July4Chi/CRELS-Device-2026)**
 - 用語定義 👉 **[GLOSSARY.md](https://github.com/July4Chi/CRELS-REUNION-2026/blob/main/GLOSSARY.md)** ／ 事実・仮説の区分 👉 **[EDITORIAL_STANDARD.md](https://github.com/July4Chi/CRELS-REUNION-2026/blob/main/EDITORIAL_STANDARD.md)**
